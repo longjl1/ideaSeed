@@ -1,0 +1,20 @@
+[project]
+name = "ideaseed"
+version = "0.1.0"
+description = "IdeaSeed MVP: an idea evolution system"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit",
+    "langgraph",
+    "langchain-core",
+    "langchain-openai",
+    "neo4j",
+    "python-dotenv",
+    "pydantic",
+    "pydantic-settings",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
